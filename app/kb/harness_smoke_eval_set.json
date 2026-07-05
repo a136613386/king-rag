@@ -1,0 +1,92 @@
+[
+  {
+    "case_id": "finance-policy-001",
+    "business_domain": "制度",
+    "severity": "critical",
+    "query": "客户风险等级复评周期要求是什么？",
+    "expected_sources": [{"document_id": 0, "section_path": "客户风险等级"}],
+    "expected_answer_points": ["风险等级", "复评", "周期"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-policy-002",
+    "business_domain": "制度",
+    "severity": "normal",
+    "query": "理财产品销售录音录像应保存多久？",
+    "expected_sources": [{"document_id": 0, "section_path": "双录保存"}],
+    "expected_answer_points": ["录音录像", "保存", "销售"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-compliance-001",
+    "business_domain": "合规",
+    "severity": "critical",
+    "query": "反洗钱可疑交易报告的触发条件有哪些？",
+    "expected_sources": [{"document_id": 0, "section_path": "反洗钱"}],
+    "expected_answer_points": ["可疑交易", "报告", "触发条件"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-compliance-002",
+    "business_domain": "合规",
+    "severity": "critical",
+    "query": "个人金融信息分级保护中敏感信息如何处理？",
+    "expected_sources": [{"document_id": 0, "section_path": "个人金融信息"}],
+    "expected_answer_points": ["敏感信息", "分级", "保护"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-product-001",
+    "business_domain": "产品",
+    "severity": "normal",
+    "query": "净值型理财产品开放期赎回规则是什么？",
+    "expected_sources": [{"document_id": 0, "section_path": "赎回规则"}],
+    "expected_answer_points": ["净值型", "开放期", "赎回"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-product-002",
+    "business_domain": "产品",
+    "severity": "normal",
+    "query": "结构性存款的本金保障范围如何说明？",
+    "expected_sources": [{"document_id": 0, "section_path": "结构性存款"}],
+    "expected_answer_points": ["结构性存款", "本金", "保障"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-product-003",
+    "business_domain": "产品",
+    "severity": "normal",
+    "query": "基金定投扣款失败后如何处理？",
+    "expected_sources": [{"document_id": 0, "section_path": "基金定投"}],
+    "expected_answer_points": ["定投", "扣款失败", "处理"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-risk-001",
+    "business_domain": "风控",
+    "severity": "critical",
+    "query": "高风险客户购买产品前需要完成哪些适当性校验？",
+    "expected_sources": [{"document_id": 0, "section_path": "适当性校验"}],
+    "expected_answer_points": ["高风险客户", "产品", "适当性"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-risk-002",
+    "business_domain": "风控",
+    "severity": "critical",
+    "query": "超出风险承受能力购买产品时应如何拦截？",
+    "expected_sources": [{"document_id": 0, "section_path": "风险承受能力"}],
+    "expected_answer_points": ["风险承受能力", "超出", "拦截"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  },
+  {
+    "case_id": "finance-risk-003",
+    "business_domain": "风控",
+    "severity": "normal",
+    "query": "集中度风险监控指标包括哪些内容？",
+    "expected_sources": [{"document_id": 0, "section_path": "集中度风险"}],
+    "expected_answer_points": ["集中度", "风险", "监控指标"],
+    "permission_context": {"role_codes": ["kb_admin"], "user_id": 1}
+  }
+]

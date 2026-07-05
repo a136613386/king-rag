@@ -1,0 +1,47 @@
+{
+  "financial_strict": {
+    "recall_at_k": 0.9,
+    "mrr_at_k": 0.8,
+    "source_hit_at_k": 0.95,
+    "answer_correctness": 0.85,
+    "recall_delta_min": -0.02,
+    "mrr_delta_min": -0.03,
+    "source_hit_delta_min": -0.01,
+    "answer_correctness_delta_min": -0.03,
+    "critical_regression_count": 0,
+    "lost_source_count": 0,
+    "permission_regression_count": 0,
+    "permission_leakage_count": 0,
+    "allow_non_critical_override": false
+  },
+  "standard": {
+    "recall_at_k": 0.85,
+    "mrr_at_k": 0.75,
+    "source_hit_at_k": 0.9,
+    "answer_correctness": 0.8,
+    "recall_delta_min": -0.02,
+    "mrr_delta_min": -0.03,
+    "source_hit_delta_min": -0.01,
+    "answer_correctness_delta_min": -0.03,
+    "critical_regression_count": 0,
+    "lost_source_count": 0,
+    "permission_regression_count": 0,
+    "permission_leakage_count": 0,
+    "allow_non_critical_override": true
+  },
+  "smoke": {
+    "recall_at_k": 0.7,
+    "mrr_at_k": 0.6,
+    "source_hit_at_k": 0.75,
+    "answer_correctness": 0.7,
+    "recall_delta_min": -0.05,
+    "mrr_delta_min": -0.08,
+    "source_hit_delta_min": -0.05,
+    "answer_correctness_delta_min": -0.08,
+    "critical_regression_count": 0,
+    "lost_source_count": 0,
+    "permission_regression_count": 0,
+    "permission_leakage_count": 0,
+    "allow_non_critical_override": true
+  }
+}

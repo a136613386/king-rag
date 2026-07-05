@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chinese Doc Output"
+  short_description: "Use Chinese body text in project docs"
+  default_prompt: "Use $chinese-doc-output when creating or editing project documentation."
